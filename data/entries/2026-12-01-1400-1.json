@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-01-1400-1",
+  "date": "2026-12-01",
+  "time": "14:00",
+  "channel": "changelog",
+  "tag": "rebalance",
+  "pillar": "rules",
+  "title": {
+    "en": "Jan-Apr 2027 power rates set: residential frozen at 3.86 baht",
+    "th": "แพตช์ค่าไฟ ม.ค.-เม.ย. 2570: ตรึงบ้านเรือน 3.86 บาท"
+  },
+  "body": {
+    "en": "The Energy Regulatory Commission froze residential power rates at 3.86 baht per unit for January–April 2027. Other user categories will average 4.73 baht per unit.",
+    "th": "กกพ. มีมติตรึงค่าไฟฟ้าภาคบ้านอยู่อาศัยงวด ม.ค.-เม.ย. 2570 ไว้ที่ 3.86 บาทต่อหน่วย ส่วนผู้ใช้ไฟฟ้าประเภทอื่นเฉลี่ยอยู่ที่ 4.73 บาทต่อหน่วย"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/economics/news_10488697",
+    "headline": "กกพ. เคาะตรึงค่าไฟบ้านงวด ม.ค.–เม.ย. 70 ที่ 3.86 บาท กลุ่มอื่นเฉลี่ย 4.73 บาท"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide electricity tariff decision for Jan–Apr 2027 directly impacts millions of households and businesses across Thailand."
+  }
+}
