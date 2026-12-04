@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-04-1352-1",
+  "date": "2026-12-04",
+  "time": "13:52",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "100-baht travel perk unlocked for weekday trips",
+    "th": "ททท. เปิดสิทธิ์ 100 เดียวเที่ยวทั่วไทยสำหรับวันธรรมดา"
+  },
+  "body": {
+    "en": "The Tourism Authority of Thailand has launched the 100-Baht Travel Across Thailand campaign. Players can claim 100-baht vouchers for weekday travel starting today.",
+    "th": "การท่องเที่ยวแห่งประเทศไทยเปิดให้กดรับสิทธิ์คูปอง 100 เดียวเที่ยวทั่วไทย สำหรับใช้เดินทางในวันธรรมดา เริ่มเปิดให้รับสิทธิ์แล้ววันนี้"
+  },
+  "source": {
+    "name": {
+      "en": "kapook.com",
+      "th": "kapook.com"
+    },
+    "url": "https://travel.kapook.com/view/500583",
+    "headline": "100 เดียว เที่ยวทั่วไทย 2569 เปิดรับสิทธิวันนี้ เช็กวิธีซื้อและใช้สิทธิที่นี่"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Matches a trending search on Google Thailand and is covered by multiple news outlets."
+  }
+}
