@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-0642-1",
+  "date": "2026-12-12",
+  "time": "06:42",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "Interprovincial bus tickets buffed: 20% off for New Year season",
+    "th": "บขส. จัดบัฟตั๋วรถทัวร์ปีใหม่ ลด 20% ส่งพัสดุถูกลง 50%"
+  },
+  "body": {
+    "en": "Transport Co., Ltd. is cutting interprovincial bus fares by 20% for the New Year period. Parcel delivery rates are also discounted by 50% to ease holiday travel.",
+    "th": "บขส. ประกาศลดค่าโดยสารรถทัวร์ 20% ต้อนรับเทศกาลปีใหม่ พร้อมมอบส่วนลดค่าจัดส่งพัสดุอีก 50% ช่วยผู้เล่นเดินทางกลับบ้านช่วงวันหยุด"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/economics/news_10500176",
+    "headline": "เฮรับปีใหม่ ! บขส. ลดค่าตั๋วโดยสาร 20% อัดโปรค่าส่งพัสดุถูกลง 50%"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide announcement of discounted public bus fares and parcel shipping rates for the New Year holiday."
+  }
+}
