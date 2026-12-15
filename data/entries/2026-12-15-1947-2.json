@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-1947-2",
+  "date": "2026-12-15",
+  "time": "19:47",
+  "channel": "changelog",
+  "tag": "event",
+  "pillar": "rules",
+  "title": {
+    "en": "Social Security hospital changes open Dec 16 for Section 33 and 39",
+    "th": "เปิดยื่นเปลี่ยนโรงพยาบาลประกันสังคม ม.33-39 เริ่ม 16 ธ.ค."
+  },
+  "body": {
+    "en": "Insured workers under Section 33 and 39 can apply to change their designated hospital for 2027 from 16 December to 31 March via four online channels.",
+    "th": "ผู้ประกันตนมาตรา 33 และ 39 สามารถยื่นขอเปลี่ยนโรงพยาบาลประจำปี 2570 ได้ตั้งแต่วันที่ 16 ธันวาคม ถึง 31 มีนาคม 2570 ผ่าน 4 ช่องทางออนไลน์"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/around-thailand/news_10502749",
+    "headline": "สปส. เปิด ผู้ประกันตน ม.33-39 ยื่นเปลี่ยนสิทธิโรงพยาบาลปี’70 เริ่ม16 ธ.ค.นี้ ผ่าน4ช่องทางออนไลน์"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide public service announcement affecting millions of insured workers."
+  }
+}
