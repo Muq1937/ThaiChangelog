@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-1401-1",
+  "date": "2026-12-16",
+  "time": "14:01",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "Household solar buff: Subsidies increased up to 75,000 baht",
+    "th": "บัฟโซลาร์เซลล์บ้าน อุดหนุนสูงสุด 75,000 บาท"
+  },
+  "body": {
+    "en": "Cabinet rules for residential solar installations have been updated. Households installing 3 kW systems receive up to 75,000 baht in subsidies, with surplus energy bought back at 2.20 baht per unit.",
+    "th": "ปรับเกณฑ์โซลาร์ภาคประชาชน ระบบ 3 กิโลวัตต์ รับเงินอุดหนุนสูงสุด 75,000 บาท พร้อมขายไฟคืนได้ที่ 2.20 บาทต่อหน่วย"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/economics/news_10503660",
+    "headline": "ครม.เคาะเพิ่มเงินอุดหนุนโซลาร์ครัวเรือน สูงสุด 7.5 หมื่นบาท หวังลดภาระประชาชนไม่ต้องกู้เงินเพิ่ม"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide Cabinet approval increasing household solar subsidies up to 75,000 baht."
+  }
+}
