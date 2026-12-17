@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-0827-1",
+  "date": "2026-12-17",
+  "time": "08:27",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "weather",
+  "title": {
+    "en": "Cool season buff incoming: Upper Thailand temps to drop 4-6°C",
+    "th": "เตรียมรับลมหนาว อุณหภูมิภาคอีสานลดลง 4-6 องศาฯ"
+  },
+  "body": {
+    "en": "The Thai Meteorological Department warned that a new cold spell will hit upper Thailand from 20 to 24 December. Northeastern regions will see temperatures drop by 4 to 6°C.",
+    "th": "กรมอุตุฯ ประกาศเตือนลมหนาวระลอกใหม่ช่วงวันที่ 20-24 ธันวาคมนี้ ส่งผลให้ประเทศไทยตอนบนมีอากาศเย็นลง โดยภาคอีสานอุณหภูมิจะลดลง 4-6 องศาฯ"
+  },
+  "source": {
+    "name": {
+      "en": "Thairath.co.th",
+      "th": "Thairath.co.th"
+    },
+    "url": "https://www.thairath.co.th/news/local/2978675",
+    "headline": "อุตุฯ ประกาศฉบับที่ 1 เตือน \"อากาศหนาวเย็น\" บริเวณไทยตอนบน ช่วง 20-24 ธ.ค."
+  },
+  "attention": {
+    "score": 9,
+    "reason": "Trending Google search with 500+ queries and covered by multiple major news outlets."
+  }
+}
