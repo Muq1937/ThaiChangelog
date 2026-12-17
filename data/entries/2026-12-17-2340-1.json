@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-2340-1",
+  "date": "2026-12-17",
+  "time": "23:40",
+  "channel": "changelog",
+  "tag": "event",
+  "pillar": "weather",
+  "title": {
+    "en": "Christmas Eve supermoon buff: Year's closest full moon on Dec 24",
+    "th": "ซูเปอร์ฟูลมูนคืนคริสต์มาสอีฟ ใกล้โลกที่สุดในรอบปี 24 ธ.ค."
+  },
+  "body": {
+    "en": "NARIT invites the public to watch the year's closest full moon on 24 December. Free stargazing events will be held at five observatories nationwide from 24 to 26 December.",
+    "th": "สดร. ชวนชมดวงจันทร์เต็มดวงใกล้โลกที่สุดในรอบปี 2569 คืน 24 ธ.ค. พร้อมจัดกิจกรรมดูดาวฟรีที่หอดูดาว 5 แห่งทั่วประเทศ วันที่ 24-26 ธ.ค."
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/around-thailand/news_10505811",
+    "headline": "คริสต์มาสอีฟ 24 ธ.ค.นี้ รอชม “ซูเปอร์ฟูลมูน” ฉลองค่ำคืนแห่งความสุขกัน"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Covered by multiple national outlets as a major astronomical event with free viewing at five observatories nationwide."
+  }
+}
