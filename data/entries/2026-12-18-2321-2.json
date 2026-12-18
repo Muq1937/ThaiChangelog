@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-2321-2",
+  "date": "2026-12-18",
+  "time": "23:21",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "Online driving licence renewals to launch on 30 December",
+    "th": "เปิดต่อใบขับขี่ออนไลน์ ดีเดย์ 30 ธ.ค. รอรับบัตรที่บ้าน"
+  },
+  "body": {
+    "en": "Drivers aged up to 55 can renew their licence online and receive the card at home starting 30 December 2026.",
+    "th": "ผู้ขับขี่อายุไม่เกิน 55 ปี สามารถยื่นต่ออายุใบขับขี่ผ่านช่องทางออนไลน์พร้อมจัดส่งบัตรถึงบ้านได้ เริ่มตั้งแต่วันที่ 30 ธ.ค. 2569 เป็นต้นไป"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod English",
+      "th": "Khaosod English"
+    },
+    "url": "https://www.khaosodenglish.com/news/transpo/2026/12/18/thailand-to-launch-online-driving-licence-renewal-on-30-december/",
+    "headline": "Thailand to launch online driving licence renewal on 30 December"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide public service upgrade allowing eligible drivers across the country to renew licences from home."
+  }
+}
