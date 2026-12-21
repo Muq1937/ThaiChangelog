@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-0605-1",
+  "date": "2026-12-22",
+  "time": "06:05",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "Current land appraisal rates extended through 2027",
+    "th": "ขยายเวลาใช้ราคาประเมินที่ดินเดิม ยิงยาวถึงสิ้นปี 2570"
+  },
+  "body": {
+    "en": "The Treasury Department has extended the 2023–2026 property valuation cycle by one year to 31 December 2027, delaying new assessment hikes to ease expenses for property owners.",
+    "th": "กรมธนารักษ์เคาะขยายเวลาใช้บัญชีราคาประเมินที่ดินรอบปี 2566–2569 ต่อไปอีก 1 ปี จนถึง 31 ธ.ค. 2570 ชะลอการปรับขึ้นราคาประเมินรอบใหม่เพื่อช่วยลดภาระค่าใช้จ่ายประชาชน"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/economics/news_10509092",
+    "headline": "ธนารักษ์ ยืดใช้ราคาประเมินที่ดินเดิมถึงปี 70 อุ้มอสังหาฯ ลดภาระประชาชน"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide rule freezing property appraisal values across Thailand affects property owners and transaction fees everywhere."
+  }
+}
