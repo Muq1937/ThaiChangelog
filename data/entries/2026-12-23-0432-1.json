@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-23-0432-1",
+  "date": "2026-12-23",
+  "time": "04:32",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "BTS NYE service extended to 2 AM on Sukhumvit, Silom and Gold lines",
+    "th": "BTS ขยายเวลาให้บริการคืนเคานต์ดาวน์ถึงตี 2"
+  },
+  "body": {
+    "en": "Trains on the Sukhumvit, Silom and Gold lines will run until 2 AM on 1 January, with final transfers at Siam at 2:45 AM. Free parking is available at Mo Chit.",
+    "th": "รถไฟฟ้า BTS สายสุขุมวิท สีลม และสายสีทอง ขยายเวลาให้บริการถึง 02.00 น. ในวันที่ 1 ม.ค. โดยรถขบวนสุดท้ายเชื่อมต่อที่สยามเวลา 02.45 น. พร้อมเปิดให้จอดรถฟรีที่หมอชิต"
+  },
+  "source": {
+    "name": {
+      "en": "Thaiger",
+      "th": "Thaiger"
+    },
+    "url": "https://thethaiger.com/news/bangkok/bts-green-gold-lines-2am-new-years-eve-2027",
+    "headline": "BTS Skytrain to run late on New Year’s Eve for countdown crowds"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Bangkok public transport service extension for New Year's Eve affecting millions of holiday commuters."
+  }
+}
