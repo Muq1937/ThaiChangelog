@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-1804-1",
+  "date": "2026-12-26",
+  "time": "18:04",
+  "channel": "changelog",
+  "tag": "nerf",
+  "pillar": "rules",
+  "title": {
+    "en": "State welfare cardholders given 12 Jan 2027 e-KYC deadline",
+    "th": "ผู้ใช้บัตรสวัสดิการฯ ต้องยืนยัน e-KYC ก่อน 12 ม.ค. 2570"
+  },
+  "body": {
+    "en": "Nearly 300,000 state welfare recipients must complete identity verification by 12 January 2027 to retain their monthly benefits.",
+    "th": "ผู้มีสิทธิบัตรสวัสดิการแห่งรัฐราว 3 แสนราย ต้องเร่งยืนยันตัวตน e-KYC ก่อนวันที่ 12 ม.ค. 2570 เพื่อไม่ให้เสียสิทธิ์การรับเงินช่วยเหลือ"
+  },
+  "source": {
+    "name": {
+      "en": "Thai PBS",
+      "th": "Thai PBS"
+    },
+    "url": "https://www.thaipbs.or.th/news/content/574840",
+    "headline": "คลังเตือน \"ผู้ได้สิทธิบัตรสวัสดิการฯ\" เร่งยืนยันตัวตนก่อน 12 ม.ค.2570"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Top Google search trend in Thailand with over 1,000 searches and reported across multiple major news outlets."
+  }
+}
