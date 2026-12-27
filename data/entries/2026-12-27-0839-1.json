@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-27-0839-1",
+  "date": "2026-12-27",
+  "time": "08:39",
+  "channel": "changelog",
+  "tag": "known",
+  "pillar": "weather",
+  "title": {
+    "en": "Cool wave patch deployed: Upper Thailand temperatures drop 3-8°C",
+    "th": "มวลอากาศเย็นส่งท้ายปี ไทยตอนบนอุณหภูมิลด 3-8 องศา"
+  },
+  "body": {
+    "en": "A strong cold air mass from China brings cooler weather to upper Thailand, dropping temperatures by 3 to 8°C. Bangkok sees a 1 to 2°C drop with strong winds.",
+    "th": "มวลอากาศเย็นกำลังแรงจากจีนแผ่ปกคลุมไทยตอนบน ทำให้อุณหภูมิลดลง 3-8 องศาเซลเซียส ส่วนกรุงเทพฯ และปริมณฑลอุณหภูมิลดลง 1-2 องศาพร้อมลมแรง"
+  },
+  "source": {
+    "name": {
+      "en": "Thairath.co.th",
+      "th": "Thairath.co.th"
+    },
+    "url": "https://www.thairath.co.th/news/society/2980566",
+    "headline": "กรมอุตุฯ ประกาศเตือน \"อากาศหนาวเย็น\" ฉบับที่ 7 เช็กจังหวัดไหนบ้างเข้าเกณฑ์"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Trending Google search with over 100,000 queries as a cold wave lowers temperatures across Thailand."
+  }
+}
