@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-1354-2",
+  "date": "2026-12-28",
+  "time": "13:54",
+  "channel": "changelog",
+  "tag": "buff",
+  "pillar": "rules",
+  "title": {
+    "en": "PTT fuel price buff: -1 baht per litre for New Year travel",
+    "th": "บัฟราคาน้ำมัน PTT ลด 1 บาท/ลิตร รับเทศกาลปีใหม่"
+  },
+  "body": {
+    "en": "PTT is reducing fuel prices by 1 baht per litre across all stations nationwide. The holiday discount runs from 30 December to 3 January.",
+    "th": "ปั๊ม PTT Station ทุกสาขาทั่วประเทศ ปรับลดราคาน้ำมันลง 1 บาทต่อลิตร ตั้งแต่วันที่ 30 ธันวาคม 2569 ถึง 3 มกราคม 2570"
+  },
+  "source": {
+    "name": {
+      "en": "Thaiger",
+      "th": "Thaiger"
+    },
+    "url": "https://thethaiger.com/news/business/ptt-cuts-pump-prices-by-1-baht-a-litre-from-30-december-to-3-january",
+    "headline": "PTT cuts pump prices by 1 baht a litre from 30 December to 3 January"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide fuel price cut across all PTT stations during peak New Year holiday travel."
+  }
+}

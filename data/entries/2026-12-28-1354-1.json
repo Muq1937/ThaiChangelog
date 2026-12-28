@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-1354-1",
+  "date": "2026-12-28",
+  "time": "13:54",
+  "channel": "changelog",
+  "tag": "rebalance",
+  "pillar": "rules",
+  "title": {
+    "en": "Buy Now, Pay Later rules rebalanced: 20% interest cap, age 20+ requirement",
+    "th": "ปรับบาลานซ์สินเชื่อ ซื้อก่อนจ่ายทีหลัง ดอกเบี้ยไม่เกิน 20%"
+  },
+  "body": {
+    "en": "Starting 1 January, BNPL providers must limit initial credit to 20,000 baht for up to 6 months. Total interest and fees are capped at 20%, and users must be at least 20 years old.",
+    "th": "มีผล 1 ม.ค. 2570 กำหนดผู้ใช้ต้องอายุ 20 ปีขึ้นไป วงเงินเริ่มต้นไม่เกิน 20,000 บาท ผ่อนได้สูงสุด 6 เดือน พร้อมคุมดอกเบี้ยและค่าธรรมเนียมรวมไม่เกิน 20%"
+  },
+  "source": {
+    "name": {
+      "en": "Khaosod",
+      "th": "ข่าวสด"
+    },
+    "url": "https://www.khaosod.co.th/economics/news_10515632",
+    "headline": "ธปท. คุม ‘ซื้อก่อน จ่ายทีหลัง’ ดอกเบี้ยรวมค่าใช้จ่ายไม่เกิน 20% เริ่ม 1 ม.ค.70"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide regulation on Buy Now Pay Later loans affecting millions of consumers starting 1 Jan."
+  }
+}
