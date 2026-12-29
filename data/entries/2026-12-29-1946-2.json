@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-29-1946-2",
+  "date": "2026-12-29",
+  "time": "19:46",
+  "channel": "changelog",
+  "tag": "rebalance",
+  "pillar": "rules",
+  "title": {
+    "en": "Bangkok rail fares capped at 17–45 baht for Thai citizens from 1 Jan",
+    "th": "แคปค่ารถไฟฟ้ากรุงเทพฯ 17-45 บาท เฉพาะคนไทย เริ่ม 1 ม.ค."
+  },
+  "body": {
+    "en": "Registered Thai passengers will pay between 17 and 45 baht per journey across eight rail lines starting 1 January. Foreign residents and tourists will pay standard fares.",
+    "th": "ผู้โดยสารไทยที่ลงทะเบียนจะจ่ายค่ารถไฟฟ้า 17-45 บาทต่อเที่ยว ครอบคลุม 8 สาย เริ่ม 1 ม.ค. 2570 ส่วนชาวต่างชาติยังคงจ่ายอัตราปกติ"
+  },
+  "source": {
+    "name": {
+      "en": "Thaiger",
+      "th": "Thaiger"
+    },
+    "url": "https://thethaiger.com/news/bangkok/bangkok-rail-fare-cap-starts-january-1-thais-only",
+    "headline": "Bangkok rail fare cap starts Jan 1, 2027, for Thais only"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Major citywide public transport fare cap taking effect 1 January that affects millions of commuters."
+  }
+}
