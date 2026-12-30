@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-30-1858-1",
+  "date": "2026-12-30",
+  "time": "18:58",
+  "channel": "changelog",
+  "tag": "nerf",
+  "pillar": "rules",
+  "title": {
+    "en": "Cross-border parcel duty nerf: Up to 30% tariff from 1 January",
+    "th": "เนิร์ฟพัสดุต่างประเทศ: เก็บภาษีนำเข้าสูงสุด 30% เริ่ม 1 ม.ค."
+  },
+  "body": {
+    "en": "Parcels ordered from abroad and sent by post or express courier face full tariff rates of up to 30% starting 1 January. Container shipments retain existing rules.",
+    "th": "พัสดุสั่งจากต่างประเทศผ่านไปรษณีย์และขนส่งด่วนจะถูกเก็บภาษีนำเข้าเต็มอัตราสูงสุด 30% เริ่ม 1 ม.ค. 2570 ขณะที่สินค้าขนส่งผ่านตู้คอนเทนเนอร์ยังใช้เกณฑ์เดิม"
+  },
+  "source": {
+    "name": {
+      "en": "Thaiger",
+      "th": "Thaiger"
+    },
+    "url": "https://thethaiger.com/news/business/online-shoppers-to-pay-up-to-30-import-duty-from-2027",
+    "headline": "Online shoppers to pay up to 30% import duty from 2027"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide tariff change affecting cross-border postal and express parcels from 1 January."
+  }
+}
