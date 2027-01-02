@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-02-1343-1",
+  "date": "2027-01-02",
+  "time": "13:43",
+  "channel": "changelog",
+  "tag": "nerf",
+  "pillar": "rules",
+  "title": {
+    "en": "Tesla Thailand prices raised up to 940,000 baht after 35% EV tax",
+    "th": "Tesla ขึ้นราคาในไทยสูงสุด 9.4 แสนบาท รับภาษี EV 35%"
+  },
+  "body": {
+    "en": "Tesla has increased prices across all models in Thailand by around 45% after a 35% excise tax on imported electric vehicles took effect on 1 January.",
+    "th": "Tesla ปรับขึ้นราคารถทุกรุ่นในไทยประมาณ 45% สูงสุด 940,000 บาท หลังเริ่มเก็บภาษีสรรพสามิตรถยนต์ไฟฟ้านำเข้า 35% ตั้งแต่วันที่ 1 มกราคม 2570"
+  },
+  "source": {
+    "name": {
+      "en": "Thaiger",
+      "th": "Thaiger"
+    },
+    "url": "https://thethaiger.com/news/business/tesla-thailand-prices-rise-35-percent-ev-tax",
+    "headline": "Tesla Thailand prices rise up to 940,000 baht as 35% EV tax starts"
+  },
+  "attention": {
+    "score": 8,
+    "reason": "Nationwide price increase on electric vehicles in Thailand following the new 35% EV excise tax on 1 January."
+  }
+}
